@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="fgBg" x1="6" y1="6" x2="58" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#020617" />
+    </linearGradient>
+    <linearGradient id="fgAccent" x1="12" y1="10" x2="52" y2="54" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#22d3ee" />
+      <stop offset="100%" stop-color="#10b981" />
+    </linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="16" fill="url(#fgBg)" />
+  <rect x="2" y="2" width="60" height="60" rx="14" stroke="url(#fgAccent)" stroke-opacity="0.45" stroke-width="2" />
+  <!-- Shield outer path -->
+  <path
+    d="M32 10L50 17.5V31.5C50 42.8 42.1 51.9 32 55C21.9 51.9 14 42.8 14 31.5V17.5L32 10Z"
+    fill="#0b1324"
+    stroke="url(#fgAccent)"
+    stroke-width="3.2"
+    stroke-linejoin="round"
+  />
+  <!-- Safety helmet / crown path -->
+  <path
+    d="M21 28C21 21.9 25.9 17 32 17C38.1 17 43 21.9 43 28H21Z"
+    fill="url(#fgAccent)"
+  />
+  <path
+    d="M18.5 28.5H45.5"
+    stroke="#e2e8f0"
+    stroke-width="2.6"
+    stroke-linecap="round"
+  />
+  <!-- Face visor & AI scan arc -->
+  <path
+    d="M23.5 34.5C23.5 39.2 27.3 43 32 43C36.7 43 40.5 39.2 40.5 34.5"
+    stroke="#22d3ee"
+    stroke-width="2.8"
+    stroke-linecap="round"
+  />
+  <circle cx="32" cy="35" r="2.6" fill="#10b981" />
+</svg>

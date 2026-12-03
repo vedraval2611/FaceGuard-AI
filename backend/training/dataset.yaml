@@ -1,0 +1,13 @@
+# Ultralytics YOLOv8 Custom PPE Dataset Configuration
+# Place your labeled Roboflow/Kaggle dataset under ./datasets/ppe/
+path: ./datasets/ppe
+train: images/train
+val: images/val
+test: images/test
+
+names:
+  0: helmet
+  1: no-helmet
+  2: mask
+  3: no-mask
+  4: person
